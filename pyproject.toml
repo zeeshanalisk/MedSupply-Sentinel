@@ -1,0 +1,9 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[project]
+name = "medsupply-sentinel"
+version = "1.0.0"
+description = "Explainable last-mile medicine supply intelligence prototype"
+requires-python = ">=3.10"
