@@ -46,16 +46,6 @@ streamlit run app.py
 
 Streamlit will print a local URL, typically `http://localhost:8501`.
 
-## Deploy on Streamlit Community Cloud
-
-1. Create a **public GitHub repository** and upload the contents of this folder (the repository root must contain `app.py` and `requirements.txt`).
-2. Open [Streamlit Community Cloud](https://share.streamlit.io/) and connect the repository.
-3. Select branch `main` (or your chosen default branch) and main file path `app.py`.
-4. Deploy. No API key, secret, database or external service is required.
-5. Open the deployed app and check all six sections, including the CSV downloads and scenario sliders.
-
-The app is designed to fit comfortably within the challenge's 10 MB repository limit; generated demo data is created at runtime rather than committed as bulky CSV files.
-
 ## Tests and quality checks
 
 ```bash
